@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "@pga/auth-provider": "0.0.19",
-    "@pga/pga-component-library": "^0.6.1",
+    "@pga/pga-component-library": "^0.6.81",
     "apollo-boost": "^0.1.10",
     "font-awesome": "^4.7.0",
     "formik": "^1.1.1",
